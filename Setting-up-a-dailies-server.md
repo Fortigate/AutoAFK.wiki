@@ -50,5 +50,7 @@ Create a new Launch batch file for each account you want to run and et voila. Yo
 
 ![image](https://github.com/Fortigate/AutoAFK/assets/46250387/42b1607b-6879-4662-93d1-afd817e545aa)
 
+If you want multiple people to have access I recommend using Rust Desk in order to allow remote access
+
 Happy automating!
 
